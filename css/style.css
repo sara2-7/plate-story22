@@ -1,0 +1,146 @@
+ body{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+ .navbar{
+    background-color:rgba(220, 218, 218, 0.416) ;
+ }
+  .nav-link .active,.nav-link:focus{
+   border: 1px solid #ffc107;
+   border-radius: 8px;
+   }
+.btn-a:hover{
+background-color: #ffc107;
+}
+.card-ss::after{
+   position: absolute;
+   content: "";
+   width: 0;
+   height: 50%;
+   top: 0;
+   left: 0;
+    background-color: #c79b1971;
+   opacity: 0.2;
+   border-radius: 2px;
+   transition:all 0.7s ease;
+}
+.card-ss:hover::after{
+   width: 100%;
+   height: 100%;
+ }
+.card-ss::before{
+    position: absolute;
+   content: "";
+   width: 50%;
+   height: 0;
+   bottom: 0;
+   right: 0;
+   background-color:  #c79b1971;
+   opacity: 0.2;
+   border-radius: 2px;
+   transition:all 0.7s ease;
+}
+.card-ss:hover::before{
+    width: 100%;
+   height: 100%;
+ }
+.nn{
+   position: fixed;
+   z-index: 9999;
+}
+.nn a:hover{
+   opacity: 0.3;
+}
+  .form-control:focus{
+   box-shadow: 0 0 5px  rgba(0, 0, 0, 0.884);
+     border: none;  
+ }  
+ .carousel-item img{
+    height: 87.3vh;
+   }
+  .carousel-caption{
+    background-color:rgba(48, 45, 45, 0.683);
+    border-radius: 5px;
+    width: 700px;
+  }
+.btn:focus{
+  box-shadow: 0 0 0 0.25rem  #b09d63aa;
+} 
+ .form-control-lg:focus{
+border-color: #000;
+box-shadow: none;
+ } 
+.section2,.container44 {
+   background-color:rgba(122, 122, 122, 0.557);
+ }
+  .section5,.section3{
+   background-color: rgba(160, 158, 158, 0.87);
+ }
+ .s-button::after{
+  filter: contrast(0) saturate(100%);
+ }
+ .s-button:not(.collapsed)::after{
+  filter: brightness(0) saturate(100%);
+ }
+ .vh-65{
+  background-color: gray;
+ }
+ .vh-65 *.text-light{
+  color: rgba(255, 255, 255, 0.655) !important;
+ }
+  .card-hover {
+  transition: transform 0.8s ease;
+  border-radius: 15px;
+  overflow: hidden;
+  height: 270px;
+ }
+.card-hover:hover {
+  transform: translatey(15px) scale(0.9);
+}
+.card-img-overlay{
+   background-color: rgba(0, 0, 0, 0.6);
+}
+ .ss{
+   clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 15% 100%) !important;
+ }
+ .img-frame{
+     clip-path: polygon(0% 0%,100% 0%,85% 100%,0% 100%);  
+ }
+ .img-frame {
+  overflow: hidden;
+      height: 350px;
+    width: 380px;
+ }
+.btn-l:hover{
+background-color: #ffc107;
+color: black !important;
+}
+.card-img-zoom {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+ .card:hover .card-img-zoom {
+  transform: scale(1.05);
+}
+.btn-f {
+  transition:  0.35s ease, color 0.35s ease, transform 0.35s ease;
+}
+.btn-f:hover {
+  background-color: #959697 !important; 
+  color: #fff;
+  transform: translatex(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.social-card {
+   transition: all 0.5s ease;
+  cursor: pointer;
+}
+.social-card:hover {
+  transform: scale(1.02) translateY(-2.5px);
+  }
+ .social-card,.row-s,.card-ss{
+   box-shadow: 8px 8px 20px rgba(30, 30, 30, 0.495);
+} 
+
+
